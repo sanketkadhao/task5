@@ -1,0 +1,62 @@
+ALEX MERCER
+Computer Science Honors Student | Full-Stack Web Developer | JavaScript Enthusiast
+Phone: +1 (555) 019-2834 | Email: alexmercer@example.com | Portfolio: alex-portfolio.com
+GitHub: github.com/alexmercer | LinkedIn: linkedin.com/in/alexmercer
+
+=============================================================================
+PROFESSIONAL SUMMARY
+=============================================================================
+A motivated Computer Science honors student specializing in full-stack web development, responsive interface design, and modern vanilla JavaScript applications. Proven ability to build production-grade web systems with clean coding structures and high Lighthouse scores.
+
+=============================================================================
+EDUCATION
+=============================================================================
+Bachelor of Science (B.S.) in Computer Science
+Silicon Valley Institute of Technology, California
+Timeline: 2023 - Present
+Current GPA: 3.9 / 4.0
+
+=============================================================================
+TECHNICAL SKILLS
+=============================================================================
+- Frontend: HTML5, CSS3, JavaScript (ES6+), jQuery, responsive layouts (Mobile-First)
+- Programming Languages: C, C++, Java, Python
+- Database Systems: MySQL, PostgreSQL, SQL queries
+- Tools & Workspaces: Git, GitHub, VS Code, npm, webpack, Chrome Developer Tools
+
+=============================================================================
+PROJECTS
+=============================================================================
+1. AI Resume Builder
+   - Designed a responsive builder web app utilizing AI prompts to generate resumes.
+   - Built with HTML5, CSS3, vanilla JavaScript, and Google Gemini APIs.
+   - Handled real-time HTML-to-PDF templates rendering and client-side caching.
+
+2. Smart Portfolio Generator
+   - Constructed an interactive generator compiling JSON profile schemas into responsive code.
+   - Implemented dynamic forms, instant rendering preview panes, and code-download bundles.
+
+3. Task Management Workspace
+   - Coded a Kanban board structure with task categorizing, dragging mechanics, and sub-tasking lists.
+   - Managed storage updates in LocalStorage and data analytics trackers.
+
+=============================================================================
+EXPERIENCE & LEADERSHIP
+=============================================================================
+Web Developer Intern | TechNova Solutions
+Timeline: May 2025 - July 2025
+- Designed semantic landing pages, reducing layout loading times by 30%.
+- Restructured user forms with clean client-side validation logic.
+
+Lead Organizer | HackSV Hackathon
+Timeline: 2025
+- Managed registration panels and web interfaces for over 1,500 event participants.
+- Managed timeline schedules, event checklists, and volunteer operations.
+
+=============================================================================
+CERTIFICATIONS
+=============================================================================
+- Oracle Certified Associate, Java SE Programmer
+- Responsive Web Design - FreeCodeCamp
+- Advanced JavaScript Algorithms and Data Structures - FreeCodeCamp
+- Git & GitHub Professional Workflow - Udemy Course

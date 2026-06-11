@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Title and Core SEO Meta Tags -->
+    <title>Alex Mercer - Advanced Developer Portfolio</title>
+    <meta name="description" content="Advanced Personal Portfolio of Alex Mercer, Computer Science Student and Full-Stack Developer. Demonstrating skills in JavaScript, HTML5, CSS3, C++, Python, and Web Design.">
+    <meta name="keywords" content="Alex Mercer, Personal Portfolio, Computer Science, Full-Stack Developer, JavaScript Developer, Web Developer Portfolio, Glassmorphism, Neumorphism">
+    <meta name="author" content="Alex Mercer">
+    
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://alex-portfolio.com/">
+    <meta property="og:title" content="Alex Mercer - Advanced Developer Portfolio">
+    <meta property="og:description" content="Computer Science student and Full-Stack developer portfolio demonstrating clean, high-performance web products.">
+    <meta property="og:image" content="https://alex-portfolio.com/assets/images/portfolio-meta.jpg">
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Alex Mercer - Advanced Developer Portfolio">
+    <meta name="twitter:description" content="Computer Science student and Full-Stack developer portfolio demonstrating clean, high-performance web products.">
+    <meta name="twitter:image" content="https://alex-portfolio.com/assets/images/portfolio-meta.jpg">
+
+    <!-- Resource Preconnection Hints -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Font Stylesheets and Icons CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Core Application CSS Sheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Theme management initialized instantly to block flashing screen states (FOUC) -->
+    <script src="js/storage.js"></script>
+
+    <!-- Schema.org JSON-LD Structured Data for Search Engines -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Alex Mercer",
+      "jobTitle": "Full-Stack Web Developer",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Silicon Valley Institute of Technology"
+      },
+      "knowsAbout": ["Web Development", "HTML5", "CSS3", "JavaScript", "C++", "Python", "MySQL", "Git"],
+      "sameAs": [
+        "https://github.com/alexmercer",
+        "https://linkedin.com/in/alexmercer"
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- 1. Preloader Screen -->
+    <div id="loading-overlay" role="presentation" aria-hidden="true">
+        <div class="loader-spinner">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+        </div>
+        <div class="loader-logo">ALEX</div>
+    </div>
+
+    <!-- 2. Sticky Glass Header/Navigation -->
+    <header id="header">
+        <div class="container">
+            <a href="#hero" class="logo" aria-label="Alex Mercer Portfolio Home">ALEX.M</a>
+            
+            <nav id="nav-links" aria-label="Main Navigation">
+                <ul class="nav-links-list">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#resume" class="nav-link">Resume</a></li>
+                    <li><a href="#blog" class="nav-link">Blog</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <!-- Theme Switcher Switch Button -->
+                <button id="theme-toggle-btn" class="icon-btn" aria-label="Switch Theme Mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+                
+                <!-- Open Mobile Drawer Toggle Button -->
+                <button id="mobile-menu-btn" class="icon-btn mobile-menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle Navigation Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 3. Hero Section (Typing titles & particle simulation overlay) -->
+        <section id="hero">
+            <canvas id="particle-canvas" aria-hidden="true"></canvas>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-subtitle reveal">Welcome to my space</span>
+                    <h1 class="hero-title reveal delay-100">Alex Mercer</h1>
+                    <div class="hero-typing reveal delay-200" aria-label="Professional Roles">
+                        <span class="typewriter-target" data-words='["Computer Science Student", "Full-Stack Developer", "JavaScript Enthusiast"]'></span>
+                    </div>
+                    <p class="hero-desc reveal delay-300">
+                        Passionate about crafting pixel-perfect, high-performance, and interactive web experiences. Final-year Computer Science student focusing on clean architectures and modern vanilla JavaScript structures.
+                    </p>
+                    <div class="hero-ctas reveal delay-400">
+                        <a href="#projects" class="btn btn-primary magnetic-btn">View Projects <i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-secondary magnetic-btn">Contact Me</a>
+                        <a href="assets/resume/alex_mercer_resume.txt" download="Alex_Mercer_Resume.txt" class="btn btn-secondary magnetic-btn" aria-label="Download Alex Mercer Resume"><i class="fas fa-download"></i> Download CV</a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual reveal delay-300">
+                    <div class="avatar-wrapper float-element">
+                        <div class="avatar-circle">
+                            <div class="avatar-img-placeholder">
+                                <!-- Modern developer coding vector icon representation -->
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4M12,18C8.66,18 5.66,16.31 4,13.82C4.03,11.16 9.33,9.7 12,9.7C14.67,9.7 19.97,11.16 20,13.82C18.34,16.31 15.34,18 12,18Z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. About Section (Timelines, leadership metrics, highlights) -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>About Me</h2>
+                    <p>My journey in engineering, designing, and coding interfaces.</p>
+                </div>
+                
+                <div class="about-grid">
+                    <!-- Left: Personal Introduction details -->
+                    <div class="about-intro-card glass-panel reveal-left">
+                        <h3>Personal Introduction</h3>
+                        <p>
+                            Hello! I am a final-year Computer Engineering student with a deep fascination for the web ecosystem. My journey started with custom styling scripts and evolved into designing optimized client-side applications. I love taking complex problems and building them down into modular, responsive, and accessible user designs.
+                        </p>
+                        <p>
+                            Beyond coding, I've spent substantial time leading student committees, managing large college events, and designing visual promotional graphics, which helps me bring a unique design and leadership perspective to development teams.
+                        </p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-box">
+                                <i class="fas fa-graduation-cap"></i>
+                                <h4>GPA 3.9</h4>
+                                <p>CS Honors Student</p>
+                            </div>
+                            <div class="highlight-box">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <h4>California</h4>
+                                <p>San Francisco, CA</p>
+                            </div>
+                            <div class="highlight-box">
+                                <i class="fas fa-users"></i>
+                                <h4>Lead Organizer</h4>
+                                <p>HackSV Hackathon</p>
+                            </div>
+                            <div class="highlight-box">
+                                <i class="fas fa-palette"></i>
+                                <h4>Designer</h4>
+                                <p>UI/UX & Graphics</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Vertical Timeline (Education, Experience, Events) -->
+                    <div class="about-timeline-wrapper reveal-right">
+                        <div class="timeline-tabs" role="tablist">
+                            <span class="tab-btn active" role="presentation"><i class="fas fa-briefcase"></i> Timeline</span>
+                        </div>
+                        
+                        <div class="timeline-container">
+                            <!-- Timeline node 1 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot" aria-hidden="true"></div>
+                                <div class="timeline-card glass-panel">
+                                    <span class="timeline-date">2023 - PRESENT</span>
+                                    <h4 class="timeline-title">B.S. in Computer Science</h4>
+                                    <p class="timeline-subtitle">Silicon Valley Institute of Technology, California</p>
+                                    <p class="timeline-desc">Acquiring detailed knowledge in Distributed Computing, Algorithms, Databases, and Software Architectures. Consistent top ranker with an honors 3.9 GPA.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Timeline node 2 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot" aria-hidden="true"></div>
+                                <div class="timeline-card glass-panel">
+                                    <span class="timeline-date">MAY 2025 - JULY 2025</span>
+                                    <h4 class="timeline-title">Web Developer Intern</h4>
+                                    <p class="timeline-subtitle">TechNova Solutions, San Francisco</p>
+                                    <p class="timeline-desc">Refactored landing pages using semantic tags, decreasing rendering bottlenecks. Standardized forms with custom async email validation engines.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Timeline node 3 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot" aria-hidden="true"></div>
+                                <div class="timeline-card glass-panel">
+                                    <span class="timeline-date">2025</span>
+                                    <h4 class="timeline-title">Lead Event Organizer</h4>
+                                    <p class="timeline-subtitle">Annual HackSV Hackathon</p>
+                                    <p class="timeline-desc">Managed participant logistics, schedules, and event websites for technical coding tracks. Oversaw a committee of 25 student volunteers.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Skills Section (Categorized linear indicators and circular gauges) -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Technical Skills</h2>
+                    <p>Categorized competencies in development languages, database structures, and environment tools.</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Left: Frontend Competencies (Circular indicators) -->
+                    <div class="skills-category-card glass-panel reveal-left">
+                        <h3><i class="fas fa-laptop-code"></i> Frontend & UI Dev</h3>
+                        <div class="skills-circles-grid">
+                            <!-- Circle gauge: HTML5 -->
+                            <div class="circle-skill-card">
+                                <div class="circle-chart-container">
+                                    <svg class="circle-chart" viewBox="0 0 80 80">
+                                        <circle class="circle-bg" cx="40" cy="40" r="30" />
+                                        <circle class="circle-bar" cx="40" cy="40" r="30" data-percent="90" stroke="#f97316" />
+                                    </svg>
+                                    <span class="circle-percentage-text">90%</span>
+                                </div>
+                                <span class="circle-skill-name">HTML5</span>
+                            </div>
+                            
+                            <!-- Circle gauge: CSS3 -->
+                            <div class="circle-skill-card">
+                                <div class="circle-chart-container">
+                                    <svg class="circle-chart" viewBox="0 0 80 80">
+                                        <circle class="circle-bg" cx="40" cy="40" r="30" />
+                                        <circle class="circle-bar" cx="40" cy="40" r="30" data-percent="85" stroke="#3b82f6" />
+                                    </svg>
+                                    <span class="circle-percentage-text">85%</span>
+                                </div>
+                                <span class="circle-skill-name">CSS3</span>
+                            </div>
+                            
+                            <!-- Circle gauge: JavaScript -->
+                            <div class="circle-skill-card">
+                                <div class="circle-chart-container">
+                                    <svg class="circle-chart" viewBox="0 0 80 80">
+                                        <circle class="circle-bg" cx="40" cy="40" r="30" />
+                                        <circle class="circle-bar" cx="40" cy="40" r="30" data-percent="88" stroke="#eab308" />
+                                    </svg>
+                                    <span class="circle-percentage-text">88%</span>
+                                </div>
+                                <span class="circle-skill-name">JavaScript</span>
+                            </div>
+                            
+                            <!-- Circle gauge: jQuery -->
+                            <div class="circle-skill-card">
+                                <div class="circle-chart-container">
+                                    <svg class="circle-chart" viewBox="0 0 80 80">
+                                        <circle class="circle-bg" cx="40" cy="40" r="30" />
+                                        <circle class="circle-bar" cx="40" cy="40" r="30" data-percent="75" stroke="#06b6d4" />
+                                    </svg>
+                                    <span class="circle-percentage-text">75%</span>
+                                </div>
+                                <span class="circle-skill-name">jQuery</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Languages & Programming (Linear Bars) -->
+                    <div class="skills-category-card glass-panel reveal-right">
+                        <h3><i class="fas fa-code"></i> Languages & Databases</h3>
+                        <div class="skills-list">
+                            <!-- Skill Item C++ -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C / C++</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="80%"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill Item Java -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Java</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="75%"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill Item Python -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="70%"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill Item MySQL -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MySQL & Databases</span>
+                                    <span class="skill-percentage">82%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="82%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Full-width Tools section -->
+                    <div class="skills-category-card glass-panel reveal delay-100" style="grid-column: 1 / -1;">
+                        <h3 style="margin-bottom: 20px;"><i class="fas fa-tools"></i> Developer Tools</h3>
+                        <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                            <span class="tag" style="font-size: 0.95rem; padding: 8px 16px;"><i class="fab fa-git-alt" style="color:#f05032"></i> Git</span>
+                            <span class="tag" style="font-size: 0.95rem; padding: 8px 16px;"><i class="fab fa-github"></i> GitHub</span>
+                            <span class="tag" style="font-size: 0.95rem; padding: 8px 16px;"><i class="fas fa-terminal"></i> VS Code Workspace</span>
+                            <span class="tag" style="font-size: 0.95rem; padding: 8px 16px;"><i class="fab fa-chrome" style="color:#4285f4"></i> DevTools</span>
+                            <span class="tag" style="font-size: 0.95rem; padding: 8px 16px;"><i class="fab fa-npm" style="color:#cb3837"></i> package manager</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Projects Section (Filtering grids, dynamic details panels) -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Selected Projects</h2>
+                    <p>Recent software products built focusing on accessibility, usability, and dynamic APIs.</p>
+                </div>
+                
+                <!-- Category filtering tags -->
+                <div class="projects-filter-bar reveal">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="webdev">Web Development</button>
+                    <button class="filter-btn" data-filter="javascript">JavaScript Utilities</button>
+                    <button class="filter-btn" data-filter="ai">AI Integrations</button>
+                </div>
+                
+                <!-- Target container where projects.js injects cards -->
+                <div id="projects-grid" class="projects-grid"></div>
+            </div>
+        </section>
+
+        <!-- 7. Resume & Statistics Section (Animated tickers) -->
+        <section id="resume" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Resume Overview</h2>
+                    <p>Current statistical highlights, certification metrics, and printable resume drafts.</p>
+                </div>
+                
+                <div class="resume-grid">
+                    <!-- Left: Interactive mockup -->
+                    <div class="resume-preview-card glass-panel reveal-left">
+                        <div class="resume-document-mockup" aria-hidden="true">
+                            <div class="resume-lines">
+                                <div class="resume-line title"></div>
+                                <div class="resume-line subtitle"></div>
+                                <div class="resume-line long"></div>
+                                <div class="resume-line med"></div>
+                                <div class="resume-line short"></div>
+                                <div style="margin-top:20px;"></div>
+                                <div class="resume-line long"></div>
+                                <div class="resume-line med"></div>
+                                <div class="resume-line short"></div>
+                            </div>
+                            <div class="resume-stamp">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,4A2,2 0 1,1 10,6A2,2 0 0,1 12,4M12,18A6,6 0 0,1 6,12A6,6 0 0,1 12,6A6,6 0 0,1 18,12A6,6 0 0,1 12,18Z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <a href="assets/resume/alex_mercer_resume.txt" download="Alex_Mercer_Resume.txt" class="btn btn-primary" aria-label="Download Alex Mercer CV"><i class="fas fa-download"></i> Download Full Resume</a>
+                    </div>
+                    
+                    <!-- Right: Statistics grid with viewport observer tickers -->
+                    <div class="stats-grid reveal-right">
+                        <!-- Stat card 1: Projects -->
+                        <div class="stat-card glass-panel">
+                            <div class="stat-icon"><i class="fas fa-tasks"></i></div>
+                            <div class="stat-count-wrap"><span class="stat-count" data-target="15">0</span>+</div>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        
+                        <!-- Stat card 2: Skills -->
+                        <div class="stat-card glass-panel">
+                            <div class="stat-icon"><i class="fas fa-gem"></i></div>
+                            <div class="stat-count-wrap"><span class="stat-count" data-target="12">0</span>+</div>
+                            <span class="stat-label">Key Developer Skills</span>
+                        </div>
+                        
+                        <!-- Stat card 3: Certs -->
+                        <div class="stat-card glass-panel">
+                            <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+                            <div class="stat-count-wrap"><span class="stat-count" data-target="6">0</span>+</div>
+                            <span class="stat-label">Certifications Earned</span>
+                        </div>
+                        
+                        <!-- Stat card 4: Experience -->
+                        <div class="stat-card glass-panel">
+                            <div class="stat-icon"><i class="fas fa-business-time"></i></div>
+                            <div class="stat-count-wrap"><span class="stat-count" data-target="1">0</span>+ Yrs</div>
+                            <span class="stat-label">Intern & Event Work</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Testimonials Section (Auto-rotating slider) -->
+        <section id="testimonials" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Testimonials</h2>
+                    <p>Endorsements and feedback from internship managers and academic group partners.</p>
+                </div>
+                
+                <div class="testimonials-container reveal">
+                    <div class="testimonial-slider glass-panel">
+                        <!-- Slide 1 -->
+                        <article class="testimonial-slide active">
+                            <p class="testimonial-content">
+                                Alex worked with us as a Web Developer Intern and was exemplary in his focus. He restructured several key user form layouts, which decreased input friction and improved loading efficiency. His knowledge of pure JavaScript and CSS variables is outstanding for an engineering student.
+                            </p>
+                            <div class="testimonial-author-wrapper">
+                                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' style='background:%231e293b'><text x='50%' y='50%' fill='%236366f1' font-size='24' font-family='sans-serif' text-anchor='middle' dominant-baseline='middle'>R</text></svg>" alt="Rajesh Sharma" class="author-img" />
+                                <h4 class="author-name">Rajesh Sharma</h4>
+                                <span class="author-role">Project Manager at TechNova Solutions</span>
+                            </div>
+                        </article>
+                        
+                        <!-- Slide 2 -->
+                        <article class="testimonial-slide">
+                            <p class="testimonial-content">
+                                We collaborated on a multi-stage campus management dashboard for our final year software design project. Alex took complete charge of coding the responsive dashboard grid, charts, and state persistence modules. His meticulous attention to WCAG guidelines made our project highly accessible.
+                            </p>
+                            <div class="testimonial-author-wrapper">
+                                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' style='background:%231e293b'><text x='50%' y='50%' fill='%233b82f6' font-size='24' font-family='sans-serif' text-anchor='middle' dominant-baseline='middle'>A</text></svg>" alt="Amit Deshmukh" class="author-img" />
+                                <h4 class="author-name">Amit Deshmukh</h4>
+                                <span class="author-role">Engineering Project Partner</span>
+                            </div>
+                        </article>
+                        
+                        <!-- Slide 3 -->
+                        <article class="testimonial-slide">
+                            <p class="testimonial-content">
+                                During our Annual HackSV Hackathon, Alex led the event coordination team. His capacity to manage schedule interfaces, build registration validation checklists, and coordinate 20+ helpers under tight deadlines was crucial for the successful execution of our coding tracks.
+                            </p>
+                            <div class="testimonial-author-wrapper">
+                                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' style='background:%231e293b'><text x='50%' y='50%' fill='%2310b981' font-size='24' font-family='sans-serif' text-anchor='middle' dominant-baseline='middle'>S</text></svg>" alt="Sneha Patil" class="author-img" />
+                                <h4 class="author-name">Dr. Sneha Patil</h4>
+                                <span class="author-role">Head of Student Activities Committee</span>
+                            </div>
+                        </article>
+                        
+                        <!-- Control actions -->
+                        <button class="icon-btn slider-btn prev" aria-label="Previous Testimonial"><i class="fas fa-chevron-left"></i></button>
+                        <button class="icon-btn slider-btn next" aria-label="Next Testimonial"><i class="fas fa-chevron-right"></i></button>
+                        
+                        <!-- Pagination indicators -->
+                        <div class="slider-dots" aria-label="Slide Selection Indicators"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Blog Section (Search & dynamic cards) -->
+        <section id="blog" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Technical Blog</h2>
+                    <p>Exploring web performance engineering, semantic interface architecture, and modern JavaScript algorithms.</p>
+                </div>
+                
+                <!-- Search & Filters -->
+                <div class="blog-controls reveal">
+                    <div class="blog-search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="blog-search" placeholder="Search blog articles..." aria-label="Search blog articles">
+                    </div>
+                    <div class="blog-filter-tabs">
+                        <button class="blog-filter-btn active" data-category="all">All Articles</button>
+                        <button class="blog-filter-btn" data-category="webdev">Design</button>
+                        <button class="blog-filter-btn" data-category="javascript">JS Code</button>
+                        <button class="blog-filter-btn" data-category="ai">AI Web</button>
+                    </div>
+                </div>
+                
+                <!-- Grid where projects.js binds cards -->
+                <div id="blog-grid" class="blog-grid"></div>
+            </div>
+        </section>
+
+        <!-- 10. Contact Section (Form validation, draft auto-save) -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Get In Touch</h2>
+                    <p>Drop a message for collaborations, freelance web builds, or internship opportunities.</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Cards info panel -->
+                    <div class="contact-info-wrapper reveal-left">
+                        <!-- Card 1 -->
+                        <div class="contact-info-card glass-panel">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p><a href="mailto:alexmercer@example.com">alexmercer@example.com</a></p>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="contact-info-card glass-panel">
+                            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-text">
+                                <h4>Phone Call</h4>
+                                <p><a href="tel:+15550192834">+1 (555) 019-2834</a></p>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="contact-info-card glass-panel">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-text">
+                                <h4>Work Location</h4>
+                                <p>San Francisco, California, USA</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Input Form Card -->
+                    <div class="contact-form-card glass-panel reveal-right">
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="contact-name">Full Name</label>
+                                <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-email">Email Address</label>
+                                <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            
+                            <div class="form-group full-width">
+                                <label for="contact-subject">Message Subject</label>
+                                <input type="text" id="contact-subject" name="subject" placeholder="Project collaboration request" required>
+                            </div>
+                            
+                            <div class="form-group full-width">
+                                <label for="contact-message">Message Details</label>
+                                <textarea id="contact-message" name="message" placeholder="Hi Alex, I would like to discuss building a custom..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary magnetic-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 11. Page Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#hero" class="logo">ALEX.M</a>
+                    <span class="footer-tagline">Final Year Computer Science Student</span>
+                </div>
+                
+                <ul class="footer-links-list">
+                    <li><a href="#hero" class="footer-link">Home</a></li>
+                    <li><a href="#about" class="footer-link">About</a></li>
+                    <li><a href="#skills" class="footer-link">Skills</a></li>
+                    <li><a href="#projects" class="footer-link">Projects</a></li>
+                    <li><a href="#resume" class="footer-link">Resume</a></li>
+                    <li><a href="#blog" class="footer-link">Blog</a></li>
+                    <li><a href="#contact" class="footer-link">Contact</a></li>
+                </ul>
+                
+                <div class="footer-socials">
+                    <a href="https://github.com/alexmercer" target="_blank" class="icon-btn" aria-label="Github Profile Link" rel="noopener"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/alexmercer" target="_blank" class="icon-btn" aria-label="LinkedIn Profile Link" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:alexmercer@example.com" class="icon-btn" aria-label="Send Mail direct"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="copyright-year">2026</span> Alex Mercer. All Rights Reserved. Built with Vanilla JS & CSS3.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 12. Floating Action Controls (Scroll to top) -->
+    <button id="back-to-top-btn" class="icon-btn" aria-label="Scroll back to top of page">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- 13. Floating Settings Configuration slide panel -->
+    <aside id="settings-panel" class="glass-panel" aria-label="Website settings panel">
+        <button id="settings-toggle-btn" class="glass-panel" aria-label="Toggle Website Settings Panel">
+            <i class="fas fa-cog"></i>
+        </button>
+        
+        <h4 class="settings-title">Site Settings</h4>
+        
+        <div class="settings-option">
+            <span class="settings-label">Particles Canvas</span>
+            <label class="switch">
+                <input type="checkbox" id="toggle-particles-check" checked>
+                <span class="slider-switch" aria-hidden="true"></span>
+            </label>
+        </div>
+    </aside>
+
+    <!-- 14. Toast Notification popup container -->
+    <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- 15. Dynamic Popups Modal structures -->
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+        <div class="modal-container glass-panel">
+            <button class="modal-close-btn" aria-label="Close details modal"><i class="fas fa-times"></i></button>
+            <div class="modal-body">
+                <span class="badge modal-header-tag modal-category">AI</span>
+                <h3 id="project-modal-title" class="modal-title">Project Title</h3>
+                
+                <div class="modal-img-wrap">
+                    <img class="modal-img" src="" alt="Project Visual Preview">
+                </div>
+                
+                <div class="modal-tags"></div>
+                
+                <div class="modal-long-desc"></div>
+                
+                <div class="modal-footer-links">
+                    <a class="btn btn-primary modal-demo" href="#" target="_blank" rel="noopener">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                    <a class="btn btn-secondary modal-github" href="#" target="_blank" rel="noopener"><i class="fab fa-github"></i> Codebase</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog Read More Modal -->
+    <div id="blog-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="blog-modal-title">
+        <div class="modal-container glass-panel">
+            <button class="modal-close-btn" aria-label="Close article modal"><i class="fas fa-times"></i></button>
+            <div class="modal-body">
+                <h3 id="blog-modal-title" class="modal-title">Blog Post Title</h3>
+                <div class="modal-date">Date & read time</div>
+                
+                <div class="modal-img-wrap">
+                    <img class="modal-img" src="" alt="Blog Cover Visual">
+                </div>
+                
+                <div class="modal-body-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Core Dynamic Action Scripts -->
+    <script src="js/projects.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+        // Update copyright year dynamically to match system time
+        document.getElementById('copyright-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

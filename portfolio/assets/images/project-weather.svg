@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#111827" />
+  <defs>
+    <linearGradient id="gradient-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="sun-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#111827" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  
+  <circle cx="200" cy="125" r="160" fill="url(#glow)" />
+  
+  <!-- Weather Display Panel -->
+  <rect x="80" y="40" width="240" height="170" rx="12" fill="#1e293b" stroke="rgba(255, 255, 255, 0.06)" stroke-width="1.5" />
+  
+  <!-- Glowing Sun -->
+  <circle cx="130" cy="90" r="24" fill="url(#sun-grad)" filter="drop-shadow(0 0 12px rgba(245, 158, 11, 0.5))" />
+  
+  <!-- Clouds overlapping Sun -->
+  <path d="M140,110 A16,16 0 0,1 165,100 A24,24 0 0,1 205,105 A18,18 0 0,1 210,120 A12,12 0 0,1 200,130 H140 A14,14 0 0,1 140,110 Z" fill="#e2e8f0" fill-opacity="0.95" />
+  <path d="M125,115 A12,12 0 0,1 140,108 A18,18 0 0,1 170,112 A14,14 0 0,1 174,124 A10,10 0 0,1 166,132 H125 A11,11 0 0,1 125,115 Z" fill="#94a3b8" fill-opacity="0.6" />
+  
+  <!-- Temperature Indicator -->
+  <text x="245" y="90" fill="#f9fafb" font-family="'Outfit', sans-serif" font-size="32" font-weight="700">24°</text>
+  <text x="245" y="110" fill="#94a3b8" font-family="sans-serif" font-size="12" font-weight="600">Sunny / London</text>
+  
+  <!-- Forecast Chart Mockup at bottom of panel -->
+  <rect x="94" y="140" width="212" height="56" rx="6" fill="#0f172a" fill-opacity="0.5" />
+  <path d="M104,180 Q130,152 156,168 T208,154 T260,172 T296,160" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" />
+  
+  <!-- Temperature nodes on graph -->
+  <circle cx="156" cy="168" r="3.5" fill="#f59e0b" stroke="#0f172a" stroke-width="1.5" />
+  <circle cx="208" cy="154" r="3.5" fill="#f59e0b" stroke="#0f172a" stroke-width="1.5" />
+  <circle cx="260" cy="172" r="3.5" fill="#3b82f6" stroke="#0f172a" stroke-width="1.5" />
+  
+  <!-- Rain drop detail -->
+  <path d="M185,124 Q185,129 187,129 Q189,129 189,124 Q189,121 187,118 Q185,121 185,124 Z" fill="#3b82f6" />
+</svg>

@@ -1,0 +1,119 @@
+/* ==========================================================================
+   ANIMATIONS.CSS - Keyframes & Scroll Reveal Framework
+   ========================================================================== */
+
+/* 1. Keyframes Library */
+
+/* Cursor Blinking (Typewriter) */
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+/* Spinner Rotation */
+@keyframes rotate-spinner {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Spinner Pulsing Logo */
+@keyframes pulse-logo {
+    0%, 100% { transform: scale(0.95); opacity: 0.7; }
+    50% { transform: scale(1.05); opacity: 1; }
+}
+
+/* Setting Panel Cog Spin */
+@keyframes rotate-cog {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Hero Circle Rotation */
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Counter rotation for maintaining vertical elements inside circular animations */
+@keyframes unrotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(-360deg); }
+}
+
+/* Pulsating shadow highlights */
+@keyframes glow-pulse {
+    0%, 100% { box-shadow: 0 4px 15px rgba(99, 102, 241, 0.25); }
+    50% { box-shadow: 0 4px 25px rgba(99, 102, 241, 0.45); }
+}
+
+/* Floating animation for elements */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+/* 2. Transition Framework (Viewport Triggers) */
+
+/* Initial state of standard reveal elements */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform, opacity;
+}
+
+/* Left-sliding scroll reveals */
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform, opacity;
+}
+
+/* Right-sliding scroll reveals */
+.reveal-right {
+    opacity: 0;
+    transform: translateX(40px);
+    transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform, opacity;
+}
+
+/* Active triggering states */
+.reveal.reveal-active,
+.reveal-left.reveal-active,
+.reveal-right.reveal-active {
+    opacity: 1;
+    transform: translate(0);
+}
+
+/* Staggered Reveal Delays */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+.delay-500 { transition-delay: 500ms; }
+
+/* 3. Micro Interactions */
+
+/* Soft floating elements (like icons) */
+.float-element {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Subtle magnetic button highlight */
+.magnetic-btn:hover {
+    transform: scale(1.03) translateY(-1px);
+}
+
+/* Image zoom/panning hover transitions */
+.zoom-img-container {
+    overflow: hidden;
+}
+.zoom-img-container img {
+    transition: transform var(--transition-slow);
+}
+.zoom-img-container:hover img {
+    transform: scale(1.06);
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#111827" />
+  <defs>
+    <linearGradient id="gradient-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#111827" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  
+  <circle cx="200" cy="125" r="160" fill="url(#glow)" />
+  
+  <!-- Editor Window mockup -->
+  <rect x="90" y="45" width="220" height="160" rx="8" fill="#1e293b" stroke="rgba(255, 255, 255, 0.06)" stroke-width="1.5" />
+  
+  <!-- Editor Header -->
+  <path d="M90,53 Q90,45 98,45 H302 Q310,45 310,53 V60 H90 Z" fill="#0f172a" />
+  <!-- Three dots -->
+  <circle cx="105" cy="52" r="3" fill="#ef4444" />
+  <circle cx="115" cy="52" r="3" fill="#f59e0b" />
+  <circle cx="125" cy="52" r="3" fill="#10b981" />
+  
+  <!-- Syntax Code Lines -->
+  <!-- Line 1: import statement -->
+  <rect x="110" y="75" width="45" height="4" rx="2" fill="#ec4899" fill-opacity="0.8" />
+  <rect x="160" y="75" width="60" height="4" rx="2" fill="#3b82f6" fill-opacity="0.8" />
+  <rect x="225" y="75" width="30" height="4" rx="2" fill="#fbbf24" fill-opacity="0.8" />
+  
+  <!-- Line 2: function declaration -->
+  <rect x="110" y="90" width="35" height="4" rx="2" fill="#ef4444" fill-opacity="0.7" />
+  <rect x="150" y="90" width="70" height="4" rx="2" fill="#10b981" />
+  <rect x="225" y="90" width="15" height="4" rx="2" fill="#f9fafb" />
+  
+  <!-- Indented block -->
+  <!-- Line 3 -->
+  <rect x="130" y="105" width="25" height="4" rx="2" fill="#6366f1" />
+  <rect x="160" y="105" width="80" height="4" rx="2" fill="#4b5563" />
+  <!-- Line 4 -->
+  <rect x="130" y="120" width="55" height="4" rx="2" fill="#ec4899" />
+  <rect x="190" y="120" width="40" height="4" rx="2" fill="#3b82f6" />
+  
+  <!-- Big Floating HTML tag code highlights -->
+  <g transform="translate(260, 140) scale(1.2)">
+    <!-- Behind highlight -->
+    <rect x="-24" y="-14" width="48" height="28" rx="6" fill="#111827" stroke="url(#gradient-accent)" stroke-width="1.5" filter="drop-shadow(0 0 10px rgba(16, 185, 129, 0.4))" />
+    <text x="0" y="5" fill="#f9fafb" font-family="'Outfit', sans-serif" font-weight="700" font-size="14" text-anchor="middle" dominant-baseline="middle">&lt;/&gt;</text>
+  </g>
+</svg>

@@ -1,0 +1,316 @@
+/* ==========================================================================
+   RESPONSIVE.CSS - Media Queries & Layout Adaptability
+   ========================================================================== */
+
+/* 1. Desktop & Laptop Optimizations (1024px - 1200px) */
+@media (max-width: 1200px) {
+    .hero-title {
+        font-size: 3.5rem;
+    }
+    .about-grid, .resume-grid, .contact-grid {
+        gap: 30px;
+    }
+}
+
+/* 2. Tablet Layout (769px - 992px) */
+@media (max-width: 992px) {
+    /* Main Layout padding */
+    .section {
+        padding: 80px 0;
+    }
+
+    /* Navbar slide drawer setup */
+    .mobile-menu-toggle {
+        display: flex;
+        z-index: 1005;
+    }
+
+    .nav-links-list {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background: var(--bg-secondary);
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.25);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        z-index: 1002;
+        transition: right var(--transition-normal);
+        border-left: 1px solid var(--border-color);
+        padding: 40px;
+    }
+
+    .nav-links-list.active {
+        right: 0;
+    }
+
+    .nav-links-list li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-link {
+        font-size: 1.25rem;
+        display: block;
+        padding: 10px 0;
+    }
+
+    /* Hero section centering & layout */
+    #hero {
+        padding-top: 100px;
+        height: auto;
+        min-height: auto;
+        padding-bottom: 60px;
+    }
+
+    #hero .container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .hero-content {
+        order: 1;
+        max-width: 100%;
+    }
+
+    .hero-ctas {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        order: 2;
+    }
+
+    .avatar-wrapper {
+        width: 280px;
+        height: 280px;
+    }
+
+    /* About grids stacking */
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-intro-card {
+        padding: 30px;
+    }
+
+    /* Skills grid alignment */
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Resume grid alignment */
+    .resume-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .resume-preview-card {
+        order: 2;
+    }
+
+    .stats-grid {
+        order: 1;
+    }
+
+    /* Contact panel layout */
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-info-wrapper {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .contact-info-card {
+        flex: 1 1 calc(50% - 15px);
+        min-width: 250px;
+    }
+}
+
+/* 3. Small Tablet & Mobile (481px - 768px) */
+@media (max-width: 768px) {
+    /* Headers scale down */
+    .section-header h2 {
+        font-size: 2rem;
+    }
+
+    .section-header {
+        margin-bottom: 40px;
+    }
+
+    .hero-title {
+        font-size: 2.8rem;
+    }
+
+    .hero-typing {
+        font-size: 1.25rem;
+    }
+
+    /* Blogs Search bar & filter layouts stacking */
+    .blog-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .blog-search-box {
+        max-width: 100%;
+    }
+
+    .blog-filter-tabs {
+        overflow-x: auto;
+        padding-bottom: 8px;
+        white-space: nowrap;
+        justify-content: flex-start;
+    }
+
+    /* Project Cards responsive adjustments */
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Testimonial container width */
+    .testimonial-slider {
+        padding: 0 24px;
+    }
+
+    .testimonial-content {
+        font-size: 1.1rem;
+    }
+
+    .slider-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 0.9rem;
+    }
+
+    .slider-btn.prev { left: -15px; }
+    .slider-btn.next { right: -15px; }
+
+    /* Contact form inputs stack full-width */
+    .contact-form {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full-width {
+        grid-column: span 1;
+    }
+
+    .contact-form button[type="submit"] {
+        grid-column: span 1;
+        width: 100%;
+    }
+
+    /* Footer layout adjustment */
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links-list {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer-socials {
+        justify-content: center;
+    }
+}
+
+/* 4. Small Mobile Portrait (Up to 480px) */
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-ctas .btn {
+        width: 100%;
+    }
+
+    .avatar-wrapper {
+        width: 220px;
+        height: 220px;
+    }
+
+    .about-intro-card {
+        padding: 24px 16px;
+    }
+
+    .about-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-container {
+        padding-left: 20px;
+    }
+
+    .timeline-container::before {
+        left: 4px;
+    }
+
+    .timeline-dot {
+        left: -20px;
+        width: 10px;
+        height: 10px;
+        border-width: 2px;
+        top: 8px;
+    }
+
+    .timeline-card {
+        padding: 16px;
+    }
+
+    .skills-category-card {
+        padding: 24px 16px;
+    }
+
+    .skills-circles-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-card {
+        padding: 24px 16px;
+    }
+
+    .contact-info-card {
+        flex: 1 1 100%;
+    }
+
+    .modal-body {
+        padding: 24px 16px;
+    }
+
+    .modal-title {
+        font-size: 1.5rem;
+    }
+}
+
+/* 5. Ultra-wide screens & High-Resolution Display Support (>1600px) */
+@media (min-width: 1600px) {
+    .container {
+        max-width: 1400px;
+    }
+    
+    body {
+        font-size: 18px;
+    }
+    
+    .hero-title {
+        font-size: 5rem;
+    }
+}
